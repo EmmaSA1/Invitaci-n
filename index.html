@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invitación CDMX · Monserrat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Una invitación muy especial para</p>
+      <h1 class="hero-name">Monserrat<span class="dot">.</span></h1>
+      <p class="hero-subtitle">Te invito a descubrir la magia de la</p>
+      <h2 class="hero-city">Ciudad de México</h2>
+      <a href="#invitacion" class="btn-hero">Ver la invitación ↓</a>
+    </div>
+    <div class="hero-img-wrapper">
+      <img
+        src="https://images.unsplash.com/photo-1518638150340-f706e86654de?w=900&auto=format&fit=crop"
+        alt="Palacio de Bellas Artes"
+        class="hero-img"
+      />
+    </div>
+  </section>
+
+  <!-- CARTA DE INVITACIÓN -->
+  <section id="invitacion" class="letter-section">
+    <div class="letter-card">
+      <span class="letter-deco">✦</span>
+      <p class="letter-text">
+        Querida <strong>Monserrat</strong>,
+      </p>
+      <p class="letter-text">
+        Me gustaría que me acompañaras a explorar una de las ciudades más
+        vibrantes y llenas de historia del mundo. La <em>Ciudad de México</em>
+        tiene museos impresionantes, arquitectura única y sabores que no
+        olvidarás.
+      </p>
+      <p class="letter-text">
+        Juntos recorreremos sus museos icónicos, nos perderemos entre murales
+        gigantes, probaremos la mejor comida callejera y viviremos una
+        aventura que quedará grabada para siempre.
+      </p>
+      <p class="letter-text letter-sign">¿Aceptas la invitación? 🌸</p>
+    </div>
+  </section>
+
+  <!-- LUGARES -->
+  <section class="places-section">
+    <h3 class="section-title">Lo que vamos a visitar</h3>
+    <p class="section-sub">Selección especial de museos y atracciones</p>
+
+    <div class="cards-grid">
+
+      <article class="place-card">
+        <div class="card-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1554907984-15263bfd63bd?w=600&auto=format&fit=crop"
+            alt="Museo Nacional de Antropología"
+          />
+          <span class="card-badge">Museo</span>
+        </div>
+        <div class="card-body">
+          <h4>Museo Nacional de Antropología</h4>
+          <p>El más grande de México. Hogar de la Piedra del Sol y miles de piezas prehispánicas únicas en el mundo.</p>
+          <span class="card-tag">🏛️ Chapultepec</span>
+        </div>
+      </article>
+
+      <article class="place-card">
+        <div class="card-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&auto=format&fit=crop"
+            alt="Palacio de Bellas Artes"
+          />
+          <span class="card-badge">Arte</span>
+        </div>
+        <div class="card-body">
+          <h4>Palacio de Bellas Artes</h4>
+          <p>Joya arquitectónica del Centro Histórico con murales de Diego Rivera, Orozco y Siqueiros en su interior.</p>
+          <span class="card-tag">🎨 Centro Histórico</span>
+        </div>
+      </article>
+
+      <article class="place-card">
+        <div class="card-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1531219432768-9f540ce91ef3?w=600&auto=format&fit=crop"
+            alt="Teotihuacán"
+          />
+          <span class="card-badge">Zona Arqueológica</span>
+        </div>
+        <div class="card-body">
+          <h4>Pirámides de Teotihuacán</h4>
+          <p>Subir la Pirámide del Sol y contemplar la ciudad más grande del mundo prehispánico. Experiencia única.</p>
+          <span class="card-tag">☀️ A 45 min de CDMX</span>
+        </div>
+      </article>
+
+      <article class="place-card">
+        <div class="card-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&auto=format&fit=crop"
+            alt="Bosque de Chapultepec"
+          />
+          <span class="card-badge">Naturaleza</span>
+        </div>
+        <div class="card-body">
+          <h4>Bosque de Chapultepec</h4>
+          <p>El pulmón verde de la ciudad. Paseos, lago, el Castillo y varios museos reunidos en un solo lugar mágico.</p>
+          <span class="card-tag">🌳 Polanco</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-section">
+    <div class="cta-inner">
+      <h3>¿Lista para la aventura, <span>Monserrat</span>?</h3>
+      <p>La Ciudad de México te espera con los brazos abiertos. Solo di que sí.</p>
+      <div class="cta-buttons">
+        <a href="#" class="btn-primary" onclick="confirmar(event)">¡Acepto ir! 🎉</a>
+        <div id="confirmacion" style="display:none; margin-top:1.5rem; font-family:'Playfair Display',serif; font-size:1.4rem; color:#3d2b1f;">
+          🌸 ¡Gracias por tu confirmación, Monserrat! 🌸
+        </div>
+        <a href="#invitacion" class="btn-secondary">Leer de nuevo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Hecho con ❤️ especialmente para <strong>Monserrat</strong></p>
+  </footer>
+
+<script>
+  function confirmar(e) {
+    e.preventDefault();
+    document.getElementById('confirmacion').style.display = 'block';
+    e.target.style.display = 'none';
+  }
+</script>
+</body>
+</html>
